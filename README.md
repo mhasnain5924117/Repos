@@ -26,7 +26,7 @@ Helpful details:
   "At a glance" and the key numbers at the top update by themselves.
 - **Dates for news and talks** are written as year-month, for example `2026-11`.
 - **Photos:** upload them in the photo field. Keep them under about 1200 px on the long side, and always
-  fill in the description. Never upload transcripts, certificates, ID documents, or other personal records.
+  fill in the description. Never upload transcripts, degree certificates, ID documents, or other personal records. (Training and membership certificates that the CV links to live in `docs/assets/certificates/`.)
 - **CV:** upload the new PDF in Profile → CV file, using the same file name
   (`Muhammad_Hasnain_CV.pdf`). Remove the phone number and home address from the PDF first.
 
