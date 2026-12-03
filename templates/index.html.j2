@@ -130,7 +130,16 @@
             {%- if profile.highlights %}
             <ul class="hero-highlights" aria-label="Highlights">
               {%- for h in profile.highlights %}
-              <li><span class="hl-value">{{ h.value | tokens }}</span><span class="hl-label">{{ h.label | tokens }}</span></li>
+              {%- set label = h.label | replace('[[as of]]', metrics_as_of) %}
+              <li>
+                <span class="hl-value">{{ h.value | tokens }}</span>
+                {%- if ', as of ' in label %}
+                <span class="hl-label">{{ label.split(', as of ', 1)[0] }}</span>
+                <span class="hl-asof">as of {{ label.split(', as of ', 1)[1] }}</span>
+                {%- else %}
+                <span class="hl-label">{{ label }}</span>
+                {%- endif %}
+              </li>
               {%- endfor %}
             </ul>
             {%- endif %}
@@ -174,6 +183,14 @@
               </li>
               {%- endfor %}
             </ol>
+            {%- if profile.education_photo %}
+            <figure class="section-photo">
+              <img src="{{ profile.education_photo.image }}" alt="{{ profile.education_photo.alt }}" loading="lazy"{% if profile.education_photo.width %} width="{{ profile.education_photo.width }}" height="{{ profile.education_photo.height }}"{% endif %} />
+              {%- if profile.education_photo.caption %}
+              <figcaption>{{ profile.education_photo.caption | md }}</figcaption>
+              {%- endif %}
+            </figure>
+            {%- endif %}
           </div>
           <aside class="about-aside">
             <h3>At a glance</h3>
@@ -306,6 +323,14 @@
             <li><span class="collab-name">{{ c.name }}</span><span class="collab-detail">{{ c.detail }}</span></li>
             {%- endfor %}
           </ul>
+          {%- if research.collaboration_photo %}
+          <figure class="section-photo">
+            <img src="{{ research.collaboration_photo.image }}" alt="{{ research.collaboration_photo.alt }}" loading="lazy"{% if research.collaboration_photo.width %} width="{{ research.collaboration_photo.width }}" height="{{ research.collaboration_photo.height }}"{% endif %} />
+            {%- if research.collaboration_photo.caption %}
+            <figcaption>{{ research.collaboration_photo.caption | md }}</figcaption>
+            {%- endif %}
+          </figure>
+          {%- endif %}
         </div>
       </section>
 
@@ -313,7 +338,7 @@
       <section class="section section-alt" id="publications">
         <div class="container">
           <h2>Publications</h2>
-          <p class="section-intro">{{ publications.intro | md }}</p>
+          <p class="section-intro">{{ publications.intro | tokens }}</p>
 
           {%- if selected_pubs %}
 
@@ -377,6 +402,7 @@
 
           <h3 class="subheading">Courses</h3>
           <table class="course-table">
+            <caption class="sr-only">Courses taught and assisted</caption>
             <thead>
               <tr><th scope="col">Course</th><th scope="col">Role and scope</th><th scope="col">Institution, term</th></tr>
             </thead>
@@ -600,7 +626,7 @@
         </div>
         <div class="anim-dialog-text">
           <p class="anim-narration" id="animation-narration" aria-live="polite"></p>
-          <h3 class="anim-dialog-title" id="animation-title"></h3>
+          <h3 class="anim-dialog-title" id="animation-title">Research animation</h3>
           <p class="anim-dialog-sub" id="animation-sub"></p>
           <p class="anim-dialog-links" id="animation-links"></p>
           <p class="anim-dialog-note">Illustrative animation based on a simplified model; reported results are in the linked paper.</p>
