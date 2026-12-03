@@ -18,19 +18,18 @@ hero_text: >-
   CFD, with applications in energy storage and fire safety.
 
 availability: >-
-  **On the faculty job market.** I expect to complete my PhD in May 2027 and am applying for tenure-track
-  positions in computational mechanics, thermal-fluid sciences, and scientific machine learning.
+  **On the job market.** I expect to complete my PhD in May 2027 and am applying for research-focused and
+  teaching-focused faculty positions, and for postdoctoral roles, in computational mechanics, thermal-fluid
+  sciences, and scientific machine learning.
 
 # The short list beside the introduction. "area" is the number of the research area it links to.
 research_focus:
-  - label: Geometry-aware graph neural surrogates
+  - label: Scientific machine learning for geometry-generalizable flow
     area: 1
-  - label: Fire response of materials and vegetation
+  - label: Solver-free operator learning
     area: 2
-  - label: Hydrogen storage and battery safety
+  - label: Earlier work in fire safety and energy storage
     area: 3
-  - label: Neural operators and solver-free training data
-    area: 4
 
 photo:
   image: assets/images/photos/headshot.jpg

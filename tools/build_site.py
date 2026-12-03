@@ -182,10 +182,16 @@ def check(content: dict) -> list[str]:
     for path in re.findall(r'(assets/[^\s"\')]+)', json.dumps(content, default=str)):
         if not (ROOT / "docs" / path).exists():
             problems.append(f"file not found: docs/{path}")
-    for project in content["research"]["selected_projects"]:
+    projects = list(content["research"].get("selected_projects") or [])
+    for area in content["research"].get("areas") or []:
+        projects.extend(area.get("videos") or [])
+    for project in projects:
         for suffix in ("-720p.mp4", "-1080p.mp4", "-poster.jpg", ".vtt"):
             if not (ROOT / "docs" / "assets" / "videos" / f"{project['video']}{suffix}").exists():
                 problems.append(f"video file not found: docs/assets/videos/{project['video']}{suffix}")
+        thumb = ROOT / "docs" / "assets" / "videos" / f"{project['video']}-thumb.jpg"
+        if not thumb.exists():
+            problems.append(f"video file not found: docs/assets/videos/{project['video']}-thumb.jpg")
     return problems
 
 
@@ -222,15 +228,20 @@ def person_json(profile: dict, contact: dict) -> str:
 
 
 def videos_json(research: dict, profile: dict) -> str:
+    projects = []
+    for area in research.get("areas") or []:
+        projects.extend(area.get("videos") or [])
+    projects.extend(research.get("selected_projects") or [])
     items = []
-    for i, p in enumerate(research["selected_projects"], 1):
+    for i, p in enumerate(projects, 1):
         v = f"{SITE_URL}assets/videos/{p['video']}"
+        thumb = f"{v}-thumb.jpg"
         items.append({
             "@type": "VideoObject",
             "position": i,
             "name": p["video_title"],
             "description": " ".join(p["video_description"].split()),
-            "thumbnailUrl": f"{v}-poster.jpg",
+            "thumbnailUrl": thumb,
             "contentUrl": f"{v}-1080p.mp4",
             "uploadDate": "2026-10-21",
             "duration": f"PT{p.get('video_length_seconds', 32)}S",
