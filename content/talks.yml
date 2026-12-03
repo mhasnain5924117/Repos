@@ -46,8 +46,3 @@ photos:
     alt: Muhammad Hasnain presenting at the podium at WCCM-ECCOMAS 2026
     caption: Presenting at WCCM-ECCOMAS 2026.
     crop: podium
-  - image: assets/images/photos/talk-essci-2024.jpg
-    width: 800
-    height: 600
-    alt: Muhammad Hasnain presenting the gypsum board calcination model at the 2024 ESSCI Spring Technical Meeting
-    caption: ESSCI Spring Technical Meeting, Athens, GA, March 2024.
