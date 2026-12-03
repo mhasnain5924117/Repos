@@ -1,16 +1,16 @@
 :root {
   --ink: #0b1f33;
   --paper: #f1efe9;
-  --teal: #1e7a8c;
+  --teal: #1c7385;
   --graphite: #3a3f44;
-  --gold: #b08d45;
+  --gold: #9e7e3e;
   --white: #ffffff;
   --line: #d8d1c3;
   --surface: #fcfbf8;
   --ink-strong: #161b2e;
   --ink-mid: #2c3450;
   --ink-muted: #5b6480;
-  --brass: #8b6f3e;
+  --brass: #7d6337;
   --hairline: #dad6ca;
   --mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   --sans: "Inter", "IBM Plex Sans", "Segoe UI", Arial, sans-serif;
@@ -28,6 +28,18 @@
 
 html {
   scroll-behavior: smooth;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }
 
 body {
@@ -638,6 +650,7 @@ figcaption {
 }
 
 .course-table {
+  position: relative;
   width: 100%;
   border-collapse: collapse;
   font-size: 0.93rem;
@@ -1172,7 +1185,15 @@ figcaption {
 
 @media (max-width: 760px) {
   .course-table thead {
-    display: none;
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
   }
 
   .course-table td {
@@ -1323,6 +1344,12 @@ section[id] {
 
 .hl-label {
   font-size: 0.8rem;
+  line-height: 1.35;
+  color: var(--ink-muted);
+}
+
+.hl-asof {
+  font-size: 0.72rem;
   line-height: 1.35;
   color: var(--ink-muted);
 }
@@ -1546,9 +1573,20 @@ section[id] {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
   .to-top,
-  .hero-focus a::after {
+  .hero-focus a::after,
+  .media-switch button,
+  .project-narration,
+  .anim-narration {
     transition: none;
+  }
+
+  .anim-dialog[open] {
+    animation: none;
   }
 }
 

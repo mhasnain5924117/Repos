@@ -75,6 +75,16 @@ def month(value) -> str:
     return f"{MONTHS[int(m.group(2)) - 1]} {m.group(1)}"
 
 
+def metrics_as_of(metrics: dict | None) -> str:
+    """'2026-12-02' -> 'December 2, 2026'. Empty when the metrics date is missing."""
+    raw = str((metrics or {}).get("updated", "")).strip()
+    m = re.fullmatch(r"(\d{4})-(\d{2})-(\d{2})", raw)
+    if not m:
+        return ""
+    day = dt.date(int(m.group(1)), int(m.group(2)), int(m.group(3)))
+    return f"{day.strftime('%B')} {day.day}, {day.year}"
+
+
 def lower_first(text: str) -> str:
     text = str(text)
     return text[:1].lower() + text[1:] if text and not text[:2].isupper() else text
@@ -248,7 +258,8 @@ def build(today: dt.date | None = None) -> str:
                                                 and p.get("status") in ("published", "in print"))),
               "[[citations]]": str(c.get("metrics", {}).get("citations", "")),
               "[[h-index]]": str(c.get("metrics", {}).get("h_index", "")),
-              "[[reviews]]": str(c.get("metrics", {}).get("reviews", ""))}
+              "[[reviews]]": str(c.get("metrics", {}).get("reviews", "")),
+              "[[as of]]": metrics_as_of(c.get("metrics"))}
 
     def fill(text) -> Markup:
         text = str(text)
@@ -271,6 +282,7 @@ def build(today: dt.date | None = None) -> str:
         videos_json=Markup(videos_json(c["research"], profile)),
         updated_iso=today.isoformat(),
         updated_label=today.strftime("%B %Y"),
+        metrics_as_of=metrics_as_of(c.get("metrics")),
     )
 
 

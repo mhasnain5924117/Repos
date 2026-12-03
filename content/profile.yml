@@ -54,21 +54,22 @@ hero_links:
 # The row of key numbers under your links. These fill in automatically:
 #   [[journal articles]] from your publications list,
 #   [[citations]] and [[h-index]] from content/metrics.yml (refreshed from Google Scholar every two weeks),
-#   [[reviews]] from content/metrics.yml (change it there by hand).
+#   [[reviews]] from content/metrics.yml (change it there by hand),
+#   [[as of]] from the updated date in content/metrics.yml.
 highlights:
   - value: "[[journal articles]]"
     label: Journal articles
   - value: "[[citations]]"
-    label: Citations
+    label: "Citations, as of [[as of]]"
   - value: "[[h-index]]"
-    label: h-index
+    label: "h-index, as of [[as of]]"
   - value: "[[reviews]]"
-    label: Manuscript reviews
+    label: "Manuscript reviews, as of [[as of]]"
 
 about:
   - >-
     I am a PhD candidate in the J. Mike Walker '66 Department of Mechanical Engineering at Texas A&M
-    University, working with Prof. N. K. Anand in the Computational Heat Transfer Laboratory. My research
+    University, working with Dr. N. K. Anand in the Computational Heat Transfer Laboratory. My research
     sits at the intersection of scientific machine learning and computational transport phenomena: I build
     graph-based neural surrogates that respect conservation laws, learn from unstructured CFD meshes, and
     generalize across geometries and operating conditions, and I use them to accelerate design and analysis
@@ -79,17 +80,19 @@ about:
     coupled heat and mass transfer in metal hydride hydrogen storage reactors and fire-response models of
     gypsum board and tree stems that were validated against experiments and supported a National
     Institute of Justice-funded project. I am a first-generation college graduate, and mentoring
-    students who are new to research is a central part of how I work.
+    students who are new to research is a central part of how I work. I am completing the Texas A&M Graduate
+    Mentoring Academy (all six milestone badges earned; Fellow designation expected December 2026) and the
+    Academy for Future Faculty (in progress, through May 2027).
 
 education:
   - years: 2024–2027 (expected)
     degree: PhD, Mechanical Engineering
     school: Texas A&M University (GPA 4.0/4.0)
     details:
-      - "Advisor: Prof. N. K. Anand. Committee: Profs. Arun Srinivasa, Shuiwang Ji, and Dorrin Jarrahbashi"
+      - "Advisor: Dr. N. K. Anand. Committee: Drs. Arun Srinivasa, Shuiwang Ji, and Dorrin Jarrahbashi"
       - >-
-        Dissertation (anticipated): *Development of Generalizable Graph-Based Deep Learning Models for
-        Geometry-Aware Fluid Flow and Heat Transfer Applications*
+        Dissertation (anticipated): *Generalizable Graph-Based Surrogate and Operator Learning for Heat
+        Transfer and Fluid Flow*
   - years: 2022–2024
     degree: MS, Mechanical Engineering
     school: Georgia Southern University (GPA 4.0/4.0)
@@ -110,15 +113,15 @@ at_a_glance:
   - label: Research areas
     text: Scientific machine learning; graph neural surrogates; CFD and heat transfer; reactive porous media; hydrogen storage; fire safety
   - label: Advisor
-    text: Prof. N. K. Anand, Computational Heat Transfer Laboratory
+    text: Dr. N. K. Anand, Computational Heat Transfer Laboratory
   - label: Publications
-    text: "[[publication counts]]; [[citations]] citations, h-index [[h-index]] ([list](#publications))"
+    text: "[[publication counts]]; [[citations]] citations, h-index [[h-index]], as of [[as of]] ([list](#publications))"
   - label: Teaching
     text: Teaching assistant for 5 courses across Texas A&M and Georgia Southern, including MEEN 344 Fluid Mechanics (90+ students)
   - label: Peer review
     text: >-
-      [[reviews]] reviews for *Int. J. Hydrogen Energy*, *Physics of Fluids*, *ASME J. Thermal Sci. Eng. Appl.*,
-      *Int. J. Thermal Sciences*, and *Computers & Fluids*
+      [[reviews]] reviews, as of [[as of]], for *Int. J. Hydrogen Energy*, *Physics of Fluids*,
+      *ASME J. Thermal Sci. Eng. Appl.*, *Int. J. Thermal Sciences*, *Computers & Fluids*, and *Energy*
   - label: Email
     text: "[mhasnain5924117@tamu.edu](mailto:mhasnain5924117@tamu.edu)"
 
