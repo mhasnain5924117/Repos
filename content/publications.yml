@@ -13,7 +13,7 @@ items:
     title: "MIGONet: A multiple-input graph neural operator with solver-free
       discrete manufactured-solution training"
     venue: Transport Phenomena
-    details: "1(4), 20260133, 2026"
+    details: "1(4), Article 20260133, published online December 2, 2026"
     links:
       - label: doi:10.1515/tp-2026-0133
         url: https://doi.org/10.1515/tp-2026-0133

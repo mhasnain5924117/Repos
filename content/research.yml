@@ -94,7 +94,8 @@ areas:
       solver-free, method-of-manufactured-solutions data-generation framework for training and
       benchmarking neural operators across PDE classes, parameter ranges, and boundary conditions,
       and built on it to propose MIGONet, a multiple-input graph neural
-      operator trained on solver-free discrete manufactured solutions (*Transport Phenomena*, 2026). I
+      operator trained on solver-free discrete manufactured solutions, published in *Transport Phenomena*
+      1(4), Article 20260133 (2026). I
       also studied stable autoregressive rollout of graph surrogates for transient advection-diffusion
       systems. As part of the ShockCast team, I contributed to a two-phase framework that learns
       adaptive time-step sizes for supersonic flows with shocks, published at ICLR 2026 with code in the
@@ -103,7 +104,7 @@ areas:
       cross-check simulations and a novelty assessment for a non-intrusive reduced-order model of
       parametric convective flows (under review, *ASME Journal of Heat and Mass Transfer*).
     links:
-      - "[Transport Phenomena (2026)](https://doi.org/10.1515/tp-2026-0133) · [arXiv:2611.05876](https://arxiv.org/abs/2611.05876)"
+      - "[Transport Phenomena 1(4), Article 20260133](https://doi.org/10.1515/tp-2026-0133) · [arXiv:2611.05876](https://arxiv.org/abs/2611.05876)"
       - "[ICLR 2026 (OpenReview)](https://openreview.net/forum?id=d4gzLgGl7I) · [arXiv:2506.07969](https://arxiv.org/abs/2506.07969)"
       - "[AIRS library (ShockCast)](https://github.com/divelab/AIRS)"
     figure:
