@@ -1,5 +1,5 @@
 intro: Citation counts are on [Google
-  Scholar](https://scholar.google.com/citations?user=YYpAj5AAAAAJ&hl=en) (as of [[as of]]) and
+  Scholar](https://scholar.google.com/citations?user=YYpAj5AAAAAJ&hl=en) (100+ as of Dec 2026) and
   [ORCID](https://orcid.org/0009-0004-6871-9713). My name is in bold in the
   author lists below.
 items:
@@ -44,8 +44,8 @@ items:
   - category: conference
     status: published
     selected: true
-    highlight: First learning framework for shock-dominated high-speed flows with
-      learned adaptive time-stepping; datasets and code released openly.
+    highlight: Contributed to a two-phase framework for adaptive time-stepping in
+      shock-dominated high-speed flows; datasets and code released in the AIRS library.
     authors: J. Helwig, S. S. Adavi, X. Zhang, Y. Lin, F. S. Chim, L. T. Vizzini, H.
       Yu, M. Hasnain, S. K. Biswas, J. J. Holloway, N. Singh, N. K. Anand, S.
       Guhathakurta, S. Ji
@@ -88,9 +88,10 @@ items:
   - category: journal
     status: published
     selected: true
-    highlight: Introduced a residual graph convolutional architecture that predicts
-      coupled velocity, pressure, and temperature fields directly on
-      unstructured CFD meshes and extrapolates in Reynolds number.
+    highlight: Predicts coupled flow and temperature fields on unstructured meshes.
+      Temperature errors were below 8% out to twice the training time, below 14%
+      on the double lid-driven cavity at Reynolds numbers up to 3000, and below
+      3% on backward-facing-step reattachment length.
     authors: M. Hasnain, N. K. Anand, A. Srinivasa, P. Kumar
     title: A novel residual multilayer perceptron-based graph convolutional network
       for modeling heat transfer and fluid flow
@@ -193,7 +194,7 @@ items:
   - category: presentation
     status: published
     selected: false
-    authors: M. Usman, M. Hasnain, S. Khan, A. Simeoni, R. Ziazi, H. Sezer
+    authors: M. U. Khan, M. Hasnain, S. Khan, A. Simeoni, R. Ziazi, H. Sezer
     title: Mathematical model for predicting injuries and temperature distributions
       in stem exposed to fire
     venue: ESSCI Spring Technical Meeting
@@ -243,7 +244,7 @@ items:
       calcination of gypsum board for forensic fire investigations
     venue: Georgia Southern University Student Research Symposium
     details: Statesboro, GA, April 2024
-    award: Top Eagle Award, first place among 176 posters.
+    award: Top Eagle Award and Best Graduate Student Award (US$500); 1st place in the graduate research category among 176 posters.
   - category: poster
     status: published
     selected: false

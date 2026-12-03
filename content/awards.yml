@@ -7,8 +7,8 @@ awards:
     text: Graduate Student Travel Award ($750), J. Mike Walker '66 Department of
       Mechanical Engineering, Texas A&M University, for ASME IMECE 2025.
   - year: "2024"
-    text: "Top Eagle Award and Best Graduate Student Award ($500), Georgia Center of
-      Innovation, Georgia Southern University Student Research Symposium: first
+    text: "Top Eagle Award and Best Graduate Student Award (US$500), Georgia Center of
+      Innovation, Georgia Southern University Student Research Symposium; 1st
       place in the graduate research category among 176 posters."
   - year: "2024"
     text: Innovation Award, second place ($350), Georgia Power, Georgia Southern
@@ -31,29 +31,33 @@ awards:
     text: 7th position nationally in the ETEA engineering entrance examination,
       Pakistan, with merit prizes from Orbit Coaching Academy and Quaid-e-Azam
       Group of Schools and Colleges.
-proposals_intro: Proposals I helped conceive and write. Full titles and amounts
-  are shown only for awarded projects.
+proposals_intro: Contributor on proposals totaling about US$2.48 million in
+  requested or awarded funding (one funded).
 proposals:
-  - "**Awarded (2023).** National Institute of Justice, U.S. Department of
-    Justice. *Experimental and Numerical Investigations for the Development and
-    Validation of Thermo-chemistry Models and Property Databases for Selected
-    Wall Lining Materials under Fire Exposure* ($290,289). PI: Hayri Sezer. My
-    role: concept development, mathematical modeling, and proposal writing.
-    Resulting outputs: [Int. J. Thermal Sciences 221
+  - "**Funded, 2023.** National Institute of Justice, U.S. Department of
+    Justice (US$290,289). *Experimental and Numerical Investigations for the
+    Development and Validation of Thermo-chemistry Models and Property Databases
+    for Selected Wall Lining Materials under Fire Exposure*. PI: Dr. Hayri
+    Sezer. My role: concept development, mathematical modeling, and proposal
+    writing. Resulting outputs: [Int. J. Thermal Sciences 221
     (2026)](https://doi.org/10.1016/j.ijthermalsci.2025.110457) and two [NIJ
     library
     records](https://nij.ojp.gov/library/publications/predicting-thermal-respon\
     se-gypsum-board-under-various-heat-flux)."
   - "**Submitted, 2026.** U.S. Department of Energy, Consolidated Innovative
-    Nuclear Research (CINR). Geometry-generalizable graph neural network
-    framework for thermal-hydraulic design optimization. PI: N. K. Anand. My
-    role: concept development, methodology formulation, and proposal writing."
-  - "**Submitted, 2026.** U.S. Department of Energy, CINR. Efficient large eddy
-    simulation framework. PI: N. K. Anand. My role: literature review,
-    conceptual development, and proposal writing."
-  - "**Submitted (2024).** NASA. Multiphysics, multiscale modeling of in-space
-    welding and additive manufacturing. PI: Hayri Sezer. My role: proposal draft
-    preparation and conceptualization."
+    Nuclear Research (CINR) (US$1,100,000 requested). *A Geometry-Generalizable
+    Framework for Optimizing Rod Bundles Using Graph Neural Networks*. PI:
+    Dr. N. K. Anand. Co-PIs: Dr. A. Srinivasa and Dr. S. Ji. Collaborators:
+    M. T. Retamales (Idaho National Laboratory) and H. Choi (General Atomics).
+    My role: concept development, methodology, and proposal writing."
+  - "**Submitted, 2026.** U.S. Department of Energy, CINR (US$500,000 requested).
+    *A Novel Efficient Large Eddy Simulation (ELES) Framework*. PI: Dr. N. K.
+    Anand. Co-PI: Dr. S. Ji. My role: literature review, conceptual development,
+    and proposal writing."
+  - "**Submitted, 2024.** NASA (US$589,556 requested). *Advancing the In-Space
+    Welding and Additive Manufacturing Process through Multiphysics and
+    Multiscale Computational Models*. PI: Dr. Hayri Sezer (Georgia Southern
+    University). My role: proposal drafting and conceptualization."
 photos:
   - image: assets/images/photos/award-2024-top-eagle-sezer.jpg
     alt: Muhammad Hasnain and Dr. Hayri Sezer holding the Top Eagle Award

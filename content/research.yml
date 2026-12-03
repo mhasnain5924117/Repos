@@ -13,13 +13,13 @@ areas:
     text: >-
       I designed graph neural network surrogates that operate directly on unstructured CFD meshes. The
       residual multilayer-perceptron graph convolutional network (ResMLP-GCN), published in
-      *Physics of Fluids* (2025), takes Reynolds number and geometric descriptors as inputs and
-      predicts coupled velocity fields for the double lid-driven cavity and backward-facing step. Trained
-      on Re 100–2000, it reproduced the dominant flow structures at Re 3000, well beyond the training
-      range. I then developed a physics-regularized surrogate, accepted in
+      *Physics of Fluids* (2025), predicts coupled flow and temperature fields on unstructured meshes,
+      trained on OpenFOAM simulations. Temperature errors were below 8% when forecasting to twice the
+      training time, below 14% on the double lid-driven cavity at extrapolated Reynolds numbers up to
+      3000, and below 3% on backward-facing-step reattachment length. I then developed a physics-regularized surrogate, accepted in
       *Physics of Fluids* (2026), that was trained on a single step height and predicted reattachment
-      lengths and velocity fields for step heights varied by ±40%, the property required for geometry
-      optimization and rapid design screening. I presented this work at WCCM-ECCOMAS 2026 and ASME IMECE
+      lengths and velocity fields for step heights varied by ±40% and for flow conditions not seen in
+      training. I presented this work at WCCM-ECCOMAS 2026 and ASME IMECE
       2025.
     links:
       - "[Physics of Fluids 37, 107138 (2025)](https://doi.org/10.1063/5.0292956) · [SSRN preprint (accepted, *Physics of Fluids*)](https://dx.doi.org/10.2139/ssrn.6446623)"
@@ -39,10 +39,10 @@ areas:
       and mass transfer with reaction kinetics in porous solids exposed to fire. For gypsum board, the most
       common wall lining, I developed a three-dimensional dehydration and calcination model under
       arbitrary heat-flux configurations, validated it against cone-calorimeter measurements at four
-      depths, and showed how calcination depth can be related to the heat-flux history a wall experienced,
-      which gives fire investigators a quantitative tool (*Int. J. Thermal Sciences*, 2026; project
-      funded by the National Institute of Justice). For vegetation, I co-developed a predictive heat
-      transfer model of tree stems under surface fire that resolves bark and wood layers with radially
+      depths, and showed how calcination depth can be related to the heat-flux history a wall experienced
+      (*Int. J. Thermal Sciences*, 2026; project funded by the National Institute of Justice). For
+      vegetation, I contributed to a predictive heat transfer model of tree stems under surface fire
+      that resolves bark and wood layers with radially
       varying moisture, matched Douglas-fir experiments more closely than FireStem2D, and converted the
       temperature history into cell-death rate and necrotic depth for symmetric and one-sided exposures
       and for several species and moisture contents (*Int. Commun. Heat Mass Transfer*, 2026).
@@ -90,12 +90,14 @@ areas:
 
   - title: Scalable, physics-informed PDE learning and hybrid solver-ML workflows
     text: >-
-      I work on the infrastructure that makes learned PDE models usable at scale. I developed a
+      I work on the data and training methods that sit alongside numerical solvers. I developed a
       solver-free, method-of-manufactured-solutions data-generation framework for training and
-      benchmarking neural operators across PDE classes, parameter ranges, and boundary conditions,
-      and built on it to propose MIGONet, a multiple-input graph neural
-      operator trained on solver-free discrete manufactured solutions, published in *Transport Phenomena*
-      1(4), Article 20260133 (2026). I
+      benchmarking neural operators across PDE classes, parameter ranges, and boundary conditions.
+      For 10,000 samples it cut data generation from about 487 s to about 3 s (more than 150 times
+      faster). Built on that data, MIGONet, a multiple-input graph neural operator trained on
+      solver-free discrete manufactured solutions and published in *Transport Phenomena* 1(4),
+      Article 20260133 (2026), reached about 10% error on unseen heat-source patterns, compared with
+      46–48% for MIONet. I
       also studied stable autoregressive rollout of graph surrogates for transient advection-diffusion
       systems. As part of the ShockCast team, I contributed to a two-phase framework that learns
       adaptive time-step sizes for supersonic flows with shocks, published at ICLR 2026 with code in the
@@ -218,7 +220,7 @@ selected_projects:
     text: >-
       Reacted-fraction and temperature fields during charging of a finned reactor, with parametric sweeps
       over supply pressure and coolant temperature. The study quantified how these operating parameters and
-      the reactor dimensions set charging time, informing safer and faster hydrogen storage design.
+      the reactor dimensions set charging time.
     sources: "[Int. J. Hydrogen Energy 71 (2024)](https://doi.org/10.1016/j.ijhydene.2024.05.311) · [IMECE 2023](https://doi.org/10.1115/IMECE2023-112874) · [RSER review (2026)](https://doi.org/10.1016/j.rser.2025.116294)"
     video_links:
       - label: Int. J. Hydrogen Energy 71 (2024)
@@ -268,7 +270,7 @@ future_directions:
 
 software:
   - Graph and CNN surrogate pipelines in PyTorch and PyTorch Geometric, with OpenFOAM mesh and field ingestion.
-  - Contributor to ShockCast in the [AIRS](https://github.com/divelab/AIRS) open-source library.
+  - Contributor to ShockCast (OpenPDE/ShockCast) in the [AIRS](https://github.com/divelab/AIRS) open-source library.
   - In-house finite-volume solvers (Python, MATLAB) for coupled heat, mass, and momentum transfer with reaction kinetics in porous media; lattice Boltzmann wildfire models.
   - Method-of-manufactured-solutions data generator for benchmarking neural operators.
   - Physics-informed neural networks in Julia SciML; validation against thermogravimetric analysis (TGA), differential scanning calorimetry (DSC), and cone-calorimeter data.

@@ -14,8 +14,8 @@ tagline: Scientific machine learning for fluid flow and heat transfer
 hero_text: >-
   I develop machine learning models that predict fluid flow and heat transfer directly on engineering
   meshes and stay accurate when the geometry or operating conditions change. Paired with validated
-  finite-volume solvers, they make design studies, optimization, and safety analysis practical at a
-  fraction of the cost of repeated CFD, with applications in energy storage and fire safety.
+  finite-volume solvers, they support design studies, optimization, and safety analysis alongside
+  CFD, with applications in energy storage and fire safety.
 
 availability: >-
   **On the faculty job market.** I expect to complete my PhD in May 2027 and am applying for tenure-track
@@ -57,12 +57,12 @@ hero_links:
 #   [[reviews]] from content/metrics.yml (change it there by hand),
 #   [[as of]] from the updated date in content/metrics.yml.
 highlights:
-  - value: "[[journal articles]]"
-    label: Journal articles
-  - value: "[[citations]]"
-    label: "Citations, as of [[as of]]"
+  - value: "[[total publications]]"
+    label: Peer-reviewed papers
+  - value: "[[citations]]+"
+    label: "Citations, as of Dec 2026"
   - value: "[[h-index]]"
-    label: "h-index, as of [[as of]]"
+    label: "h-index, as of Dec 2026"
   - value: "[[reviews]]"
     label: "Manuscript reviews, as of [[as of]]"
 
@@ -72,14 +72,14 @@ about:
     University, working with Dr. N. K. Anand in the Computational Heat Transfer Laboratory. My research
     sits at the intersection of scientific machine learning and computational transport phenomena: I build
     graph-based neural surrogates that respect conservation laws, learn from unstructured CFD meshes, and
-    generalize across geometries and operating conditions, and I use them to accelerate design and analysis
-    of thermal-fluid systems without giving up the reliability of first-principles solvers.
+    generalize across geometries and operating conditions, and I use them in design and analysis of
+    thermal-fluid systems while keeping the reliability of first-principles solvers.
   - >-
     Before Texas A&M, I completed an MS in Mechanical Engineering at Georgia Southern University with
     Dr. Hayri Sezer in the Fire and Energy (FireGY) Laboratory, where I developed finite-volume models of
-    coupled heat and mass transfer in metal hydride hydrogen storage reactors and fire-response models of
-    gypsum board and tree stems that were validated against experiments and supported a National
-    Institute of Justice-funded project. I am a first-generation college graduate, and mentoring
+    coupled heat and mass transfer in metal hydride hydrogen storage reactors and a three-dimensional
+    model of gypsum board under fire, validated against experiments on a National Institute of
+    Justice-funded project, and contributed to a heat-transfer model of tree stems. I am a first-generation college graduate, and mentoring
     students who are new to research is a central part of how I work. I am completing the Texas A&M Graduate
     Mentoring Academy (all six milestone badges earned; Fellow designation expected December 2026) and the
     Academy for Future Faculty (in progress, through May 2027).
@@ -122,7 +122,7 @@ at_a_glance:
   - label: Advisor
     text: Dr. N. K. Anand, Computational Heat Transfer Laboratory
   - label: Publications
-    text: "[[publication counts]]; [[citations]] citations, h-index [[h-index]], as of [[as of]] ([list](#publications))"
+    text: "[[publication counts]]; [[citations]]+ citations, h-index [[h-index]] (Google Scholar, as of Dec 2026) ([list](#publications))"
   - label: Teaching
     text: Teaching assistant for 5 courses across Texas A&M and Georgia Southern, including MEEN 344 Fluid Mechanics (90+ students)
   - label: Peer review

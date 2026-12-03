@@ -171,7 +171,6 @@
             <li><a href="#contact">Contact</a></li>
           </ul>
         </nav>
-        <a class="button button-primary header-cv" href="assets/cv/Muhammad_Hasnain_CV.pdf" target="_blank" rel="noopener">CV (PDF)</a>
       </div>
     </header>
 
@@ -185,7 +184,7 @@
             <h1>Muhammad Hasnain</h1>
             <p class="hero-subtitle">PhD Candidate, Mechanical Engineering, Texas A&amp;M University</p>
             <p class="hero-tagline">Scientific machine learning for fluid flow and heat transfer</p>
-            <p class="lead">I develop machine learning models that predict fluid flow and heat transfer directly on engineering meshes and stay accurate when the geometry or operating conditions change. Paired with validated finite-volume solvers, they make design studies, optimization, and safety analysis practical at a fraction of the cost of repeated CFD, with applications in energy storage and fire safety.</p>
+            <p class="lead">I develop machine learning models that predict fluid flow and heat transfer directly on engineering meshes and stay accurate when the geometry or operating conditions change. Paired with validated finite-volume solvers, they support design studies, optimization, and safety analysis alongside CFD, with applications in energy storage and fire safety.</p>
             <div class="hero-focus">
               <p class="hero-focus-label">Research focus</p>
               <ul>
@@ -209,18 +208,18 @@
             </ul>
             <ul class="hero-highlights" aria-label="Highlights">
               <li>
-                <span class="hl-value">7</span>
-                <span class="hl-label">Journal articles</span>
+                <span class="hl-value">10</span>
+                <span class="hl-label">Peer-reviewed papers</span>
               </li>
               <li>
-                <span class="hl-value">100</span>
+                <span class="hl-value">100+</span>
                 <span class="hl-label">Citations</span>
-                <span class="hl-asof">as of December 2, 2026</span>
+                <span class="hl-asof">as of Dec 2026</span>
               </li>
               <li>
                 <span class="hl-value">4</span>
                 <span class="hl-label">h-index</span>
-                <span class="hl-asof">as of December 2, 2026</span>
+                <span class="hl-asof">as of Dec 2026</span>
               </li>
               <li>
                 <span class="hl-value">21</span>
@@ -246,8 +245,8 @@
         <div class="container about-grid">
           <div>
             <h2>About</h2>
-            <p>I am a PhD candidate in the J. Mike Walker '66 Department of Mechanical Engineering at Texas A&amp;M University, working with Dr. N. K. Anand in the Computational Heat Transfer Laboratory. My research sits at the intersection of scientific machine learning and computational transport phenomena: I build graph-based neural surrogates that respect conservation laws, learn from unstructured CFD meshes, and generalize across geometries and operating conditions, and I use them to accelerate design and analysis of thermal-fluid systems without giving up the reliability of first-principles solvers.</p>
-            <p>Before Texas A&amp;M, I completed an MS in Mechanical Engineering at Georgia Southern University with Dr. Hayri Sezer in the Fire and Energy (FireGY) Laboratory, where I developed finite-volume models of coupled heat and mass transfer in metal hydride hydrogen storage reactors and fire-response models of gypsum board and tree stems that were validated against experiments and supported a National Institute of Justice-funded project. I am a first-generation college graduate, and mentoring students who are new to research is a central part of how I work. I am completing the Texas A&amp;M Graduate Mentoring Academy (all six milestone badges earned; Fellow designation expected December 2026) and the Academy for Future Faculty (in progress, through May 2027).</p>
+            <p>I am a PhD candidate in the J. Mike Walker '66 Department of Mechanical Engineering at Texas A&amp;M University, working with Dr. N. K. Anand in the Computational Heat Transfer Laboratory. My research sits at the intersection of scientific machine learning and computational transport phenomena: I build graph-based neural surrogates that respect conservation laws, learn from unstructured CFD meshes, and generalize across geometries and operating conditions, and I use them in design and analysis of thermal-fluid systems while keeping the reliability of first-principles solvers.</p>
+            <p>Before Texas A&amp;M, I completed an MS in Mechanical Engineering at Georgia Southern University with Dr. Hayri Sezer in the Fire and Energy (FireGY) Laboratory, where I developed finite-volume models of coupled heat and mass transfer in metal hydride hydrogen storage reactors and a three-dimensional model of gypsum board under fire, validated against experiments on a National Institute of Justice-funded project, and contributed to a heat-transfer model of tree stems. I am a first-generation college graduate, and mentoring students who are new to research is a central part of how I work. I am completing the Texas A&amp;M Graduate Mentoring Academy (all six milestone badges earned; Fellow designation expected December 2026) and the Academy for Future Faculty (in progress, through May 2027).</p>
             <h3 class="subheading">Education</h3>
             <ol class="edu-list">
               <li>
@@ -287,7 +286,7 @@
               <dt>Advisor</dt>
               <dd>Dr. N. K. Anand, Computational Heat Transfer Laboratory</dd>
               <dt>Publications</dt>
-              <dd>10 peer-reviewed: 7 journal articles (6 published, 1 accepted), 3 refereed conference papers; 2 under review; 100 citations, h-index 4, as of December 2, 2026 (<a href="#publications">list</a>)</dd>
+              <dd>10 peer-reviewed: 7 journal articles (6 published, 1 accepted), 3 refereed conference papers; 2 under review; 100+ citations, h-index 4 (Google Scholar, as of Dec 2026) (<a href="#publications">list</a>)</dd>
               <dt>Teaching</dt>
               <dd>Teaching assistant for 5 courses across Texas A&amp;M and Georgia Southern, including MEEN 344 Fluid Mechanics (90+ students)</dd>
               <dt>Peer review</dt>
@@ -310,7 +309,7 @@
               <div class="area-body">
                 <p class="area-index">Area 1</p>
                 <h3>Geometry-aware, physics-regularized graph learning for thermal-fluid systems</h3>
-                <p>I designed graph neural network surrogates that operate directly on unstructured CFD meshes. The residual multilayer-perceptron graph convolutional network (ResMLP-GCN), published in <em>Physics of Fluids</em> (2025), takes Reynolds number and geometric descriptors as inputs and predicts coupled velocity fields for the double lid-driven cavity and backward-facing step. Trained on Re 100–2000, it reproduced the dominant flow structures at Re 3000, well beyond the training range. I then developed a physics-regularized surrogate, accepted in <em>Physics of Fluids</em> (2026), that was trained on a single step height and predicted reattachment lengths and velocity fields for step heights varied by ±40%, the property required for geometry optimization and rapid design screening. I presented this work at WCCM-ECCOMAS 2026 and ASME IMECE 2025.</p>
+                <p>I designed graph neural network surrogates that operate directly on unstructured CFD meshes. The residual multilayer-perceptron graph convolutional network (ResMLP-GCN), published in <em>Physics of Fluids</em> (2025), predicts coupled flow and temperature fields on unstructured meshes, trained on OpenFOAM simulations. Temperature errors were below 8% when forecasting to twice the training time, below 14% on the double lid-driven cavity at extrapolated Reynolds numbers up to 3000, and below 3% on backward-facing-step reattachment length. I then developed a physics-regularized surrogate, accepted in <em>Physics of Fluids</em> (2026), that was trained on a single step height and predicted reattachment lengths and velocity fields for step heights varied by ±40% and for flow conditions not seen in training. I presented this work at WCCM-ECCOMAS 2026 and ASME IMECE 2025.</p>
                 <ul class="area-links">
                   <li><a href="https://doi.org/10.1063/5.0292956" target="_blank" rel="noopener">Physics of Fluids 37, 107138 (2025)</a> · <a href="https://dx.doi.org/10.2139/ssrn.6446623" target="_blank" rel="noopener">SSRN preprint (accepted, <em>Physics of Fluids</em>)</a></li>
                 </ul>
@@ -324,7 +323,7 @@
               <div class="area-body">
                 <p class="area-index">Area 2</p>
                 <h3>Fire safety: thermal response of building materials and vegetation</h3>
-                <p>In the Fire and Energy Laboratory at Georgia Southern, I built finite-volume models of coupled heat and mass transfer with reaction kinetics in porous solids exposed to fire. For gypsum board, the most common wall lining, I developed a three-dimensional dehydration and calcination model under arbitrary heat-flux configurations, validated it against cone-calorimeter measurements at four depths, and showed how calcination depth can be related to the heat-flux history a wall experienced, which gives fire investigators a quantitative tool (<em>Int. J. Thermal Sciences</em>, 2026; project funded by the National Institute of Justice). For vegetation, I co-developed a predictive heat transfer model of tree stems under surface fire that resolves bark and wood layers with radially varying moisture, matched Douglas-fir experiments more closely than FireStem2D, and converted the temperature history into cell-death rate and necrotic depth for symmetric and one-sided exposures and for several species and moisture contents (<em>Int. Commun. Heat Mass Transfer</em>, 2026).</p>
+                <p>In the Fire and Energy Laboratory at Georgia Southern, I built finite-volume models of coupled heat and mass transfer with reaction kinetics in porous solids exposed to fire. For gypsum board, the most common wall lining, I developed a three-dimensional dehydration and calcination model under arbitrary heat-flux configurations, validated it against cone-calorimeter measurements at four depths, and showed how calcination depth can be related to the heat-flux history a wall experienced (<em>Int. J. Thermal Sciences</em>, 2026; project funded by the National Institute of Justice). For vegetation, I contributed to a predictive heat transfer model of tree stems under surface fire that resolves bark and wood layers with radially varying moisture, matched Douglas-fir experiments more closely than FireStem2D, and converted the temperature history into cell-death rate and necrotic depth for symmetric and one-sided exposures and for several species and moisture contents (<em>Int. Commun. Heat Mass Transfer</em>, 2026).</p>
                 <ul class="area-links">
                   <li><a href="https://doi.org/10.1016/j.icheatmasstransfer.2026.112653" target="_blank" rel="noopener">Int. Commun. Heat Mass Transfer 180, 112653 (2026)</a></li>
                   <li><a href="https://doi.org/10.1016/j.ijthermalsci.2025.110457" target="_blank" rel="noopener">Int. J. Thermal Sciences 221, 110457 (2026)</a></li>
@@ -354,7 +353,7 @@
               <div class="area-body">
                 <p class="area-index">Area 4</p>
                 <h3>Scalable, physics-informed PDE learning and hybrid solver-ML workflows</h3>
-                <p>I work on the infrastructure that makes learned PDE models usable at scale. I developed a solver-free, method-of-manufactured-solutions data-generation framework for training and benchmarking neural operators across PDE classes, parameter ranges, and boundary conditions, and built on it to propose MIGONet, a multiple-input graph neural operator trained on solver-free discrete manufactured solutions, published in <em>Transport Phenomena</em> 1(4), Article 20260133 (2026). I also studied stable autoregressive rollout of graph surrogates for transient advection-diffusion systems. As part of the ShockCast team, I contributed to a two-phase framework that learns adaptive time-step sizes for supersonic flows with shocks, published at ICLR 2026 with code in the open-source AIRS library. Earlier, I implemented physics-informed neural networks in Julia SciML for transient scalar transport and coupled learned models with OpenFOAM. I also supplied OpenFOAM cross-check simulations and a novelty assessment for a non-intrusive reduced-order model of parametric convective flows (under review, <em>ASME Journal of Heat and Mass Transfer</em>).</p>
+                <p>I work on the data and training methods that sit alongside numerical solvers. I developed a solver-free, method-of-manufactured-solutions data-generation framework for training and benchmarking neural operators across PDE classes, parameter ranges, and boundary conditions. For 10,000 samples it cut data generation from about 487 s to about 3 s (more than 150 times faster). Built on that data, MIGONet, a multiple-input graph neural operator trained on solver-free discrete manufactured solutions and published in <em>Transport Phenomena</em> 1(4), Article 20260133 (2026), reached about 10% error on unseen heat-source patterns, compared with 46–48% for MIONet. I also studied stable autoregressive rollout of graph surrogates for transient advection-diffusion systems. As part of the ShockCast team, I contributed to a two-phase framework that learns adaptive time-step sizes for supersonic flows with shocks, published at ICLR 2026 with code in the open-source AIRS library. Earlier, I implemented physics-informed neural networks in Julia SciML for transient scalar transport and coupled learned models with OpenFOAM. I also supplied OpenFOAM cross-check simulations and a novelty assessment for a non-intrusive reduced-order model of parametric convective flows (under review, <em>ASME Journal of Heat and Mass Transfer</em>).</p>
                 <ul class="area-links">
                   <li><a href="https://doi.org/10.1515/tp-2026-0133" target="_blank" rel="noopener">Transport Phenomena 1(4), Article 20260133</a> · <a href="https://arxiv.org/abs/2611.05876" target="_blank" rel="noopener">arXiv:2611.05876</a></li>
                   <li><a href="https://openreview.net/forum?id=d4gzLgGl7I" target="_blank" rel="noopener">ICLR 2026 (OpenReview)</a> · <a href="https://arxiv.org/abs/2506.07969" target="_blank" rel="noopener">arXiv:2506.07969</a></li>
@@ -484,7 +483,7 @@
                 <p class="project-narration" aria-live="polite"></p>
                 <a class="figure-link project-figure" hidden href="assets/images/figures/fig-metal-hydride-results.jpg" target="_blank" rel="noopener"><img src="assets/images/figures/fig-metal-hydride-results.jpg" alt="Reacted fraction and temperature contours in a metal hydride reactor at 1000 and 2000 seconds of charging, with plots of average reacted fraction versus pressure and fluid temperature" width="1400" height="788" loading="lazy" /></a>
               </div>
-              <p>Reacted-fraction and temperature fields during charging of a finned reactor, with parametric sweeps over supply pressure and coolant temperature. The study quantified how these operating parameters and the reactor dimensions set charging time, informing safer and faster hydrogen storage design.</p>
+              <p>Reacted-fraction and temperature fields during charging of a finned reactor, with parametric sweeps over supply pressure and coolant temperature. The study quantified how these operating parameters and the reactor dimensions set charging time.</p>
               <p class="pub-why"><a href="https://doi.org/10.1016/j.ijhydene.2024.05.311" target="_blank" rel="noopener">Int. J. Hydrogen Energy 71 (2024)</a> · <a href="https://doi.org/10.1115/IMECE2023-112874" target="_blank" rel="noopener">IMECE 2023</a> · <a href="https://doi.org/10.1016/j.rser.2025.116294" target="_blank" rel="noopener">RSER review (2026)</a></p>
               <p class="project-actions">
                 <button
@@ -534,7 +533,7 @@
               <h3>Software and methods</h3>
               <ul class="tight">
                 <li>Graph and CNN surrogate pipelines in PyTorch and PyTorch Geometric, with OpenFOAM mesh and field ingestion.</li>
-                <li>Contributor to ShockCast in the <a href="https://github.com/divelab/AIRS" target="_blank" rel="noopener">AIRS</a> open-source library.</li>
+                <li>Contributor to ShockCast (OpenPDE/ShockCast) in the <a href="https://github.com/divelab/AIRS" target="_blank" rel="noopener">AIRS</a> open-source library.</li>
                 <li>In-house finite-volume solvers (Python, MATLAB) for coupled heat, mass, and momentum transfer with reaction kinetics in porous media; lattice Boltzmann wildfire models.</li>
                 <li>Method-of-manufactured-solutions data generator for benchmarking neural operators.</li>
                 <li>Physics-informed neural networks in Julia SciML; validation against thermogravimetric analysis (TGA), differential scanning calorimetry (DSC), and cone-calorimeter data.</li>
@@ -565,7 +564,7 @@
       <section class="section section-alt" id="publications">
         <div class="container">
           <h2>Publications</h2>
-          <p class="section-intro">Citation counts are on <a href="https://scholar.google.com/citations?user=YYpAj5AAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a> (as of December 2, 2026) and <a href="https://orcid.org/0009-0004-6871-9713" target="_blank" rel="noopener">ORCID</a>. My name is in bold in the author lists below.</p>
+          <p class="section-intro">Citation counts are on <a href="https://scholar.google.com/citations?user=YYpAj5AAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a> (100+ as of Dec 2026) and <a href="https://orcid.org/0009-0004-6871-9713" target="_blank" rel="noopener">ORCID</a>. My name is in bold in the author lists below.</p>
 
           <h3 class="subheading">Selected publications</h3>
           <ol class="pub-list pub-selected">
@@ -575,7 +574,7 @@
             </li>
             <li>
               <p class="pub-cite">J. Helwig, S. S. Adavi, X. Zhang, Y. Lin, F. S. Chim, L. T. Vizzini, H. Yu, <strong>M. Hasnain</strong>, S. K. Biswas, J. J. Holloway, N. Singh, N. K. Anand, S. Guhathakurta, S. Ji. A two-phase deep learning framework for adaptive time-stepping in high-speed flow modeling. <em>International Conference on Learning Representations (ICLR)</em>, 2026. <a class="doi" href="https://openreview.net/forum?id=d4gzLgGl7I" target="_blank" rel="noopener">OpenReview</a> · <a class="doi" href="https://arxiv.org/abs/2506.07969" target="_blank" rel="noopener">arXiv:2506.07969</a></p>
-              <p class="pub-why">First learning framework for shock-dominated high-speed flows with learned adaptive time-stepping; datasets and code released openly.</p>
+              <p class="pub-why">Contributed to a two-phase framework for adaptive time-stepping in shock-dominated high-speed flows; datasets and code released in the AIRS library.</p>
             </li>
             <li>
               <p class="pub-cite"><strong>M. Hasnain</strong>, H. Sezer, S. P. Kozhumal. Predicting thermal response of gypsum board under various heat flux configurations: A three-dimensional mathematical model. <em>International Journal of Thermal Sciences</em>, 221, 110457, 2026. <a class="doi" href="https://doi.org/10.1016/j.ijthermalsci.2025.110457" target="_blank" rel="noopener">doi:10.1016/j.ijthermalsci.2025.110457</a></p>
@@ -587,7 +586,7 @@
             </li>
             <li>
               <p class="pub-cite"><strong>M. Hasnain</strong>, N. K. Anand, A. Srinivasa, P. Kumar. A novel residual multilayer perceptron-based graph convolutional network for modeling heat transfer and fluid flow. <em>Physics of Fluids</em>, 37(10), 107138, 2025. <a class="doi" href="https://doi.org/10.1063/5.0292956" target="_blank" rel="noopener">doi:10.1063/5.0292956</a></p>
-              <p class="pub-why">Introduced a residual graph convolutional architecture that predicts coupled velocity, pressure, and temperature fields directly on unstructured CFD meshes and extrapolates in Reynolds number.</p>
+              <p class="pub-why">Predicts coupled flow and temperature fields on unstructured meshes. Temperature errors were below 8% out to twice the training time, below 14% on the double lid-driven cavity at Reynolds numbers up to 3000, and below 3% on backward-facing-step reattachment length.</p>
             </li>
           </ol>
           <h3 class="subheading">Journal articles <span class="heading-count">7</span></h3>
@@ -618,7 +617,7 @@
               <li><strong>M. Hasnain</strong>, N. K. Anand, A. Srinivasa, P. Kumar. Application of graph neural networks for heat transfer and fluid flow problems. <em>ASME IMECE 2025</em>, Machine Learning and Quantum Computing for Fluids track, Memphis, TN, November 2025.</li>
               <li><strong>M. Hasnain</strong>, R. Paye, T. Borth, G. E. Gorbett, S. P. Kozhumal, H. Sezer. Three-dimensional mathematical modeling of heat and mass transfer during calcination of gypsum board exposed to fire. <em>Eastern States Section of the Combustion Institute (ESSCI) Spring Technical Meeting</em>, Athens, GA, March 2024.</li>
               <li>S. Khan, <strong>M. Hasnain</strong>, J. Casa, A. Said, V. Akkerman, M. Selvaraj, A. Simeoni, H. Sezer. Mathematical modeling of heat-induced decomposition kinetics leading to thermal runaway in lithium-ion batteries. <em>ESSCI Spring Technical Meeting</em>, Athens, GA, March 2024.</li>
-              <li>M. Usman, <strong>M. Hasnain</strong>, S. Khan, A. Simeoni, R. Ziazi, H. Sezer. Mathematical model for predicting injuries and temperature distributions in stem exposed to fire. <em>ESSCI Spring Technical Meeting</em>, Athens, GA, March 2024.</li>
+              <li>M. U. Khan, <strong>M. Hasnain</strong>, S. Khan, A. Simeoni, R. Ziazi, H. Sezer. Mathematical model for predicting injuries and temperature distributions in stem exposed to fire. <em>ESSCI Spring Technical Meeting</em>, Athens, GA, March 2024.</li>
               <li>A. Idris, S. Khan, <strong>M. Hasnain</strong>, M. Selvaraj, A. Simeoni, H. Sezer. Numerical modeling of spontaneous ignition in large coal stockpiles using finite volume method. <em>ESSCI Spring Technical Meeting</em>, Athens, GA, March 2024.</li>
               <li><strong>M. Hasnain</strong>, R. Paye, J. Casa, T. Borth, G. E. Gorbett, S. P. Kozhumal, H. Sezer. 3D mathematical model for heat and mass transfer mechanisms in gypsum board exposed to fire. <em>13th U.S. National Combustion Meeting</em>, College Station, TX, March 2023. <a class="doi" href="https://nij.ojp.gov/library/publications/3d-mathematical-model-heat-and-mass-transfer-mechanisms-gypsum-board-exposed" target="_blank" rel="noopener">NIJ library record</a></li>
               <li>S. Khan, <strong>M. Hasnain</strong>, A. Liaqat, V. Akkerman, H. Ahmed, S. P. Kozhumal, H. Sezer. The self-heating ignition of lithium-ion batteries: A comparative study of COMSOL and GPYRO models with finite volume toolbox. <em>13th U.S. National Combustion Meeting</em>, College Station, TX, March 2023.</li>
@@ -628,7 +627,7 @@
             <summary><span class="more-title">Posters</span> <span class="more-count">10</span></summary>
             <ol class="pub-list">
               <li><strong>M. Hasnain</strong>, H. Sezer. Mathematical modeling of heat and mass transfer in metal-hydrides for safer and more efficient hydrogen storage reactors. <em>9th Annual Texas A&amp;M Conference on Energy</em>, College Station, TX, September 2025.</li>
-              <li><strong>M. Hasnain</strong>, M. U. Khan, H. Sezer. Three-dimensional multiphysics modeling of heat and mass transfer during calcination of gypsum board for forensic fire investigations. <em>Georgia Southern University Student Research Symposium</em>, Statesboro, GA, April 2024. <strong>Top Eagle Award, first place among 176 posters.</strong></li>
+              <li><strong>M. Hasnain</strong>, M. U. Khan, H. Sezer. Three-dimensional multiphysics modeling of heat and mass transfer during calcination of gypsum board for forensic fire investigations. <em>Georgia Southern University Student Research Symposium</em>, Statesboro, GA, April 2024. <strong>Top Eagle Award and Best Graduate Student Award (US$500); 1st place in the graduate research category among 176 posters.</strong></li>
               <li><strong>M. Hasnain</strong>, H. Sezer. Mathematical modeling of coupled heat and mass transport in metal-hydrides for safer and more efficient hydrogen storage systems. <em>Georgia Southern University Student Research Symposium</em>, Statesboro, GA, April 2024. <strong>Georgia Power Innovation Award, second place.</strong></li>
               <li><strong>M. Hasnain</strong>, H. Sezer. Solving transient advection-diffusion equations using PINNs and the finite volume method. <em>Georgia Southern University Student Research Symposium</em>, Statesboro, GA, April 2024.</li>
               <li>P. D. Castillo, S. Khan, <strong>M. Hasnain</strong>, H. Sezer. An immersed boundary method for drag coefficient calculations in complex rigid and flexible vegetation. <em>Georgia Southern University Student Research Symposium</em>, Statesboro, GA, April 2024.</li>
@@ -806,7 +805,7 @@
               <ul class="award-list">
                 <li><span class="award-year">2026</span><span>Research and Presentation Travel Award ($1,000) and Child Care Travel Award ($750), Graduate and Professional School, Texas A&amp;M University, for WCCM-ECCOMAS 2026, Munich.</span></li>
                 <li><span class="award-year">2025</span><span>Graduate Student Travel Award ($750), J. Mike Walker '66 Department of Mechanical Engineering, Texas A&amp;M University, for ASME IMECE 2025.</span></li>
-                <li><span class="award-year">2024</span><span>Top Eagle Award and Best Graduate Student Award ($500), Georgia Center of Innovation, Georgia Southern University Student Research Symposium: first place in the graduate research category among 176 posters.</span></li>
+                <li><span class="award-year">2024</span><span>Top Eagle Award and Best Graduate Student Award (US$500), Georgia Center of Innovation, Georgia Southern University Student Research Symposium; 1st place in the graduate research category among 176 posters.</span></li>
                 <li><span class="award-year">2024</span><span>Innovation Award, second place ($350), Georgia Power, Georgia Southern University Student Research Symposium.</span></li>
                 <li><span class="award-year">2023</span><span>Graduate Student Organization Research Award ($750) and Travel Grant for IMECE 2023, Georgia Southern University.</span></li>
                 <li><span class="award-year">2023</span><span>SALT Research Awards (second and third place) and Gulfstream Aerospace Research Award (third place), Georgia Southern University Student Research Symposium.</span></li>
@@ -817,12 +816,12 @@
             </article>
             <article class="panel">
               <h3>Research proposals</h3>
-              <p class="pub-why">Proposals I helped conceive and write. Full titles and amounts are shown only for awarded projects.</p>
+              <p class="pub-why">Contributor on proposals totaling about US$2.48 million in requested or awarded funding (one funded).</p>
               <ul class="tight">
-                <li><strong>Awarded (2023).</strong> National Institute of Justice, U.S. Department of Justice. <em>Experimental and Numerical Investigations for the Development and Validation of Thermo-chemistry Models and Property Databases for Selected Wall Lining Materials under Fire Exposure</em> ($290,289). PI: Hayri Sezer. My role: concept development, mathematical modeling, and proposal writing. Resulting outputs: <a href="https://doi.org/10.1016/j.ijthermalsci.2025.110457" target="_blank" rel="noopener">Int. J. Thermal Sciences 221 (2026)</a> and two <a href="https://nij.ojp.gov/library/publications/predicting-thermal-response-gypsum-board-under-various-heat-flux" target="_blank" rel="noopener">NIJ library records</a>.</li>
-                <li><strong>Submitted, 2026.</strong> U.S. Department of Energy, Consolidated Innovative Nuclear Research (CINR). Geometry-generalizable graph neural network framework for thermal-hydraulic design optimization. PI: N. K. Anand. My role: concept development, methodology formulation, and proposal writing.</li>
-                <li><strong>Submitted, 2026.</strong> U.S. Department of Energy, CINR. Efficient large eddy simulation framework. PI: N. K. Anand. My role: literature review, conceptual development, and proposal writing.</li>
-                <li><strong>Submitted (2024).</strong> NASA. Multiphysics, multiscale modeling of in-space welding and additive manufacturing. PI: Hayri Sezer. My role: proposal draft preparation and conceptualization.</li>
+                <li><strong>Funded, 2023.</strong> National Institute of Justice, U.S. Department of Justice (US$290,289). <em>Experimental and Numerical Investigations for the Development and Validation of Thermo-chemistry Models and Property Databases for Selected Wall Lining Materials under Fire Exposure</em>. PI: Dr. Hayri Sezer. My role: concept development, mathematical modeling, and proposal writing. Resulting outputs: <a href="https://doi.org/10.1016/j.ijthermalsci.2025.110457" target="_blank" rel="noopener">Int. J. Thermal Sciences 221 (2026)</a> and two <a href="https://nij.ojp.gov/library/publications/predicting-thermal-response-gypsum-board-under-various-heat-flux" target="_blank" rel="noopener">NIJ library records</a>.</li>
+                <li><strong>Submitted, 2026.</strong> U.S. Department of Energy, Consolidated Innovative Nuclear Research (CINR) (US$1,100,000 requested). <em>A Geometry-Generalizable Framework for Optimizing Rod Bundles Using Graph Neural Networks</em>. PI: Dr. N. K. Anand. Co-PIs: Dr. A. Srinivasa and Dr. S. Ji. Collaborators: M. T. Retamales (Idaho National Laboratory) and H. Choi (General Atomics). My role: concept development, methodology, and proposal writing.</li>
+                <li><strong>Submitted, 2026.</strong> U.S. Department of Energy, CINR (US$500,000 requested). <em>A Novel Efficient Large Eddy Simulation (ELES) Framework</em>. PI: Dr. N. K. Anand. Co-PI: Dr. S. Ji. My role: literature review, conceptual development, and proposal writing.</li>
+                <li><strong>Submitted, 2024.</strong> NASA (US$589,556 requested). <em>Advancing the In-Space Welding and Additive Manufacturing Process through Multiphysics and Multiscale Computational Models</em>. PI: Dr. Hayri Sezer (Georgia Southern University). My role: proposal drafting and conceptualization.</li>
               </ul>
             </article>
           </div>
@@ -939,9 +938,9 @@
               <li><time datetime="2025-08">Aug 2025</time><span>Selected for the Summer PACES Research Training Workshop on HPC and AI/ML workflows, Albuquerque, NM.</span></li>
               <li><time datetime="2024-08">Aug 2024</time><span>Began PhD at Texas A&amp;M University in the Computational Heat Transfer Laboratory with Dr. N. K. Anand; completed the Teaching Assistant Institute.</span></li>
               <li><time datetime="2024-06">Jun 2024</time><span>Defended MS thesis at Georgia Southern; metal hydride reactor paper published in <em>International Journal of Hydrogen Energy</em>.</span></li>
-              <li><time datetime="2024-04">Apr 2024</time><span>Top Eagle Award (first among 176 posters) and Georgia Power Innovation Award at the Georgia Southern Student Research Symposium.</span></li>
-              <li><time datetime="2024-03">Mar 2024</time><span>Four fire and combustion modeling presentations at the ESSCI Spring Technical Meeting, Athens, GA.</span></li>
-              <li><time datetime="2023-11">Nov 2023</time><span>Two papers presented at ASME IMECE 2023, New Orleans, with a Graduate Student Organization travel grant.</span></li>
+              <li><time datetime="2024-04">Apr 2024</time><span>Top Eagle Award and Best Graduate Student Award (US$500), 1st place in the graduate research category among 176 posters, and the Georgia Power Innovation Award (2nd place) at the Georgia Southern University Student Research Symposium.</span></li>
+              <li><time datetime="2024-03">Mar 2024</time><span>Presented gypsum-board calcination modeling at the ESSCI Spring Technical Meeting, Athens, GA, plus three co-authored presentations.</span></li>
+              <li><time datetime="2023-11">Nov 2023</time><span>Presented a metal-hydride hydrogen storage paper at ASME IMECE 2023, New Orleans, with a Graduate Student Organization travel grant.</span></li>
               <li><time datetime="2023-04">Apr 2023</time><span>SALT and Gulfstream Aerospace research awards at the Georgia Southern Student Research Symposium.</span></li>
               <li><time datetime="2023-03">Mar 2023</time><span>Presented the 3D gypsum board model at the 13th U.S. National Combustion Meeting, College Station.</span></li>
             </ul>
