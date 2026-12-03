@@ -443,6 +443,13 @@ figcaption {
   margin-top: 0.45rem;
 }
 
+.area-videos {
+  grid-column: 1 / -1;
+  display: grid;
+  gap: 0.9rem;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
 .figure-link {
   display: block;
   line-height: 0;

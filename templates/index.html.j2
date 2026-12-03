@@ -88,7 +88,6 @@
             <li><a href="#contact">Contact</a></li>
           </ul>
         </nav>
-        <a class="button button-primary header-cv" href="{{ profile.cv }}" target="_blank" rel="noopener">CV (PDF)</a>
       </div>
     </header>
 
@@ -233,69 +232,49 @@
                 {%- endif %}
               </figure>
               {%- endif %}
-            </article>
-            {%- endfor %}
-          </div>
-
-          <h3 class="subheading">Selected projects</h3>
-          <p class="section-intro projects-intro">{{ research.projects_intro | md }}</p>
-          <div class="project-grid">
-            {%- for p in research.selected_projects %}
-            {%- set v = "assets/videos/" ~ p.video %}
-            <article class="project-card project-card-media">
-              <h4>{{ p.title }}</h4>
-              <div class="media-switch" role="group" aria-label="Media for {{ p.title | lower_first }}">
-                <button type="button" class="is-active" data-media="animation" aria-pressed="true">Animation</button>
-                <button type="button" data-media="figure" aria-pressed="false">Paper figure</button>
+              {%- if a.videos %}
+              <div class="area-videos">
+                {%- for p in a.videos %}
+                {%- set v = "assets/videos/" ~ p.video %}
+                <article class="project-card project-card-media">
+                  <h4>{{ p.title }}</h4>
+                  <div class="media-switch" role="group" aria-label="Media for {{ p.title | lower_first }}">
+                    <button type="button" class="is-active" data-media="animation" aria-pressed="true">Animation</button>
+                    <button type="button" data-media="figure" aria-pressed="false">Paper figure</button>
+                  </div>
+                  <div class="project-media">
+                    <video class="project-video" controls muted playsinline preload="none" poster="{{ v }}-thumb.jpg" width="1280" height="720" aria-label="Animated summary: {{ p.video_title | lower_first }}">
+                      <source src="{{ v }}-720p.mp4" type="video/mp4" />
+                      <track kind="captions" src="{{ v }}.vtt" srclang="en" label="English" default />
+                    </video>
+                    <p class="project-narration" aria-live="polite"></p>
+                    <a class="figure-link project-figure" hidden href="{{ p.figure.image }}" target="_blank" rel="noopener"><img src="{{ p.figure.image }}" alt="{{ p.figure.alt }}"{% if p.figure.width %} width="{{ p.figure.width }}"{% endif %}{% if p.figure.height %} height="{{ p.figure.height }}"{% endif %} loading="lazy" /></a>
+                  </div>
+                  <p>{{ p.text | md }}</p>
+                  <p class="pub-why">{{ p.sources | md }}</p>
+                  <p class="project-actions">
+                    <button
+                      type="button"
+                      class="link-button"
+                      data-animation-open="{{ p.video }}"
+                      data-src="{{ v }}-720p.mp4"
+                      data-hd="{{ v }}-1080p.mp4"
+                      data-poster="{{ v }}-thumb.jpg"
+                      data-vtt="{{ v }}.vtt"
+                      data-title="{{ p.video_title }}"
+                      data-sub="{{ p.video_summary }}"
+                      data-links="{{ p.video_links | links_json }}"
+                    >Enlarge animation</button>
+                    <span aria-hidden="true">·</span>
+                    <a href="{{ v }}-1080p.mp4" download>Full HD (MP4)</a>
+                  </p>
+                </article>
+                {%- endfor %}
               </div>
-              <div class="project-media">
-                <video class="project-video" controls muted playsinline preload="none" poster="{{ v }}-poster.jpg" width="1280" height="720" aria-label="Animated summary: {{ p.video_title | lower_first }}">
-                  <source src="{{ v }}-720p.mp4" type="video/mp4" />
-                  <track kind="captions" src="{{ v }}.vtt" srclang="en" label="English" default />
-                </video>
-                <p class="project-narration" aria-live="polite"></p>
-                <a class="figure-link project-figure" hidden href="{{ p.figure.image }}" target="_blank" rel="noopener"><img src="{{ p.figure.image }}" alt="{{ p.figure.alt }}"{% if p.figure.width %} width="{{ p.figure.width }}"{% endif %}{% if p.figure.height %} height="{{ p.figure.height }}"{% endif %} loading="lazy" /></a>
-              </div>
-              <p>{{ p.text | md }}</p>
-              <p class="pub-why">{{ p.sources | md }}</p>
-              <p class="project-actions">
-                <button
-                  type="button"
-                  class="link-button"
-                  data-animation-open="{{ p.video }}"
-                  data-src="{{ v }}-720p.mp4"
-                  data-hd="{{ v }}-1080p.mp4"
-                  data-poster="{{ v }}-poster.jpg"
-                  data-vtt="{{ v }}.vtt"
-                  data-title="{{ p.video_title }}"
-                  data-sub="{{ p.video_summary }}"
-                  data-links="{{ p.video_links | links_json }}"
-                >Enlarge animation</button>
-                <span aria-hidden="true">·</span>
-                <a href="{{ v }}-1080p.mp4" download>Full HD (MP4)</a>
-              </p>
-            </article>
-            {%- endfor %}
-          </div>
-
-          {%- if research.further_projects %}
-
-          <h3 class="subheading">Further projects</h3>
-          <div class="project-grid">
-            {%- for p in research.further_projects %}
-            <article class="project-card">
-              <h4>{{ p.title }}</h4>
-              {%- if p.figure %}
-              {{ figure_link(p.figure) }}
-              {%- endif %}
-              <p>{{ p.text | md }}</p>
-              {%- if p.sources %}
-              <p class="pub-why">{{ p.sources | md }}</p>
               {%- endif %}
             </article>
             {%- endfor %}
           </div>
-          {%- endif %}
 
           <div class="two-col">
             <article class="panel">
@@ -340,20 +319,6 @@
           <h2>Publications</h2>
           <p class="section-intro">{{ publications.intro | tokens }}</p>
 
-          {%- if selected_pubs %}
-
-          <h3 class="subheading">Selected publications</h3>
-          <ol class="pub-list pub-selected">
-            {%- for p in selected_pubs %}
-            <li>
-              <p class="pub-cite">{{ p | citation }}</p>
-              {%- if p.highlight %}
-              <p class="pub-why">{{ p.highlight | md }}</p>
-              {%- endif %}
-            </li>
-            {%- endfor %}
-          </ol>
-          {%- endif %}
           {%- for group in pub_groups %}
 
           {%- if group.collapsed %}
