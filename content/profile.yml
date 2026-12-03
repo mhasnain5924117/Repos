@@ -52,7 +52,7 @@ hero_links:
     url: https://www.researchgate.net/profile/Muhammad-Hasnain-40
 
 # The row of key numbers under your links. These fill in automatically:
-#   [[journal articles]] from your publications list,
+#   [[journal articles]] from your publications list (published and accepted journal articles),
 #   [[citations]] and [[h-index]] from content/metrics.yml (refreshed from Google Scholar every two weeks),
 #   [[reviews]] from content/metrics.yml (change it there by hand),
 #   [[as of]] from the updated date in content/metrics.yml.

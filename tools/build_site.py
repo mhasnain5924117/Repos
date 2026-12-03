@@ -118,25 +118,41 @@ def citation(p: dict) -> Markup:
     return Markup(" ".join(parts))
 
 
+def _status(item: dict) -> str:
+    return item.get("status", "published")
+
+
 def publication_counts(items: list[dict]) -> str:
+    """Peer-reviewed total counts journal and conference papers, including those accepted but not yet published.
+
+    Manuscripts under review are reported separately and are not part of that total.
+    """
     def count(pred):
         return sum(1 for p in items if pred(p))
-
-    journals = count(lambda p: p["category"] == "journal" and p.get("status") in ("published", "in print"))
-    conferences = count(lambda p: p["category"] == "conference" and p.get("status", "published") == "published")
-    to_appear = count(lambda p: p.get("status") == "to appear")
-    under_review = count(lambda p: p.get("status") == "under review")
 
     def n(k, one, many):
         return f"{k} {one if k == 1 else many}"
 
-    bits = [n(journals, "journal article", "journal articles"),
-            n(conferences, "refereed conference paper", "refereed conference papers")]
-    if to_appear:
-        bits.append(f"{to_appear} to appear")
+    published = ("published", "in print")
+    journal_published = count(lambda p: p["category"] == "journal" and _status(p) in published)
+    journal_accepted = count(lambda p: p["category"] == "journal" and _status(p) == "to appear")
+    journals = journal_published + journal_accepted
+    conf_published = count(lambda p: p["category"] == "conference" and _status(p) in published)
+    conf_accepted = count(lambda p: p["category"] == "conference" and _status(p) == "to appear")
+    conferences = conf_published + conf_accepted
+    under_review = count(lambda p: _status(p) == "under review")
+
+    journal_bit = n(journals, "journal article", "journal articles")
+    if journal_accepted:
+        journal_bit += f" ({journal_published} published, {journal_accepted} accepted)"
+    conf_bit = n(conferences, "refereed conference paper", "refereed conference papers")
+    if conf_accepted:
+        conf_bit += f" ({conf_published} published, {conf_accepted} accepted)"
+
+    summary = f"{journals + conferences} peer-reviewed: {journal_bit}, {conf_bit}"
     if under_review:
-        bits.append(f"{under_review} under review")
-    return ", ".join(bits)
+        summary += f"; {under_review} under review"
+    return summary
 
 
 # ---------------------------------------------------------------- checks
@@ -252,10 +268,11 @@ def build(today: dt.date | None = None) -> str:
     env = Environment(loader=FileSystemLoader(TEMPLATES), autoescape=True, undefined=StrictUndefined,
                       keep_trailing_newline=True)
     env.undefined = Undefined  # optional fields may be left out of the YAML files
-    journals = sum(1 for p in pubs if p["category"] == "journal" and p.get("status") in ("published", "in print"))
+    peer_reviewed = ("published", "in print", "to appear")
+    journals = sum(1 for p in pubs if p["category"] == "journal" and p.get("status", "published") in peer_reviewed)
     tokens = {"[[publication counts]]": counts, "[[journal articles]]": str(journals),
               "[[total publications]]": str(sum(1 for p in pubs if p["category"] in ("journal", "conference")
-                                                and p.get("status") in ("published", "in print"))),
+                                                and p.get("status", "published") in peer_reviewed)),
               "[[citations]]": str(c.get("metrics", {}).get("citations", "")),
               "[[h-index]]": str(c.get("metrics", {}).get("h_index", "")),
               "[[reviews]]": str(c.get("metrics", {}).get("reviews", "")),
