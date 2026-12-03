@@ -6,7 +6,7 @@ invited:
   - date: 2026-04
     text: >-
       **Invited workshop**, Research Excellence Series: Roadmap to Publication, Undergraduate Research Group
-      (UROG), GIKI, Pakistan. "The Blueprint: Methodology and Experimental Design."
+      (UROG), GIKI, Pakistan, April 19. "The Blueprint: Methodology and Experimental Design."
   - date: 2026-01
     text: >-
       **Use-Inspired Spotlight presentation**, RAISE AI Bridge Summit, Texas A&M University, College
@@ -27,7 +27,7 @@ contributed:
   - date: 2023-03
     text: 13th U.S. National Combustion Meeting, College Station, TX. 3D mathematical model for heat and mass transfer mechanisms in gypsum board exposed to fire.
 
-# The large photo, then the two smaller photos below it
+# The large photo, then the smaller photos below it. A replacement ESSCI photo is the third item.
 main_photo:
   image: assets/images/photos/talk-wccm-2026-slide.jpg
   width: 1200
@@ -46,8 +46,9 @@ photos:
     alt: Muhammad Hasnain presenting at the podium at WCCM-ECCOMAS 2026
     caption: Presenting at WCCM-ECCOMAS 2026.
     crop: podium
-  - image: assets/images/photos/talk-essci-2024.jpg
-    width: 800
-    height: 600
-    alt: Muhammad Hasnain presenting the gypsum board calcination model at the 2024 ESSCI Spring Technical Meeting
-    caption: ESSCI Spring Technical Meeting, Athens, GA, March 2024.
+  - image: assets/images/photos/talk-essci-2024-gypsum.jpg
+    width: 1280
+    height: 720
+    alt: Muhammad Hasnain at the podium presenting gypsum board calcination modeling, with the initial and boundary conditions slide, at the ESSCI Spring Technical Meeting in Athens, Georgia, March 2024
+    caption: Presenting gypsum board calcination modeling at the ESSCI Spring Technical Meeting, Athens, GA, March 2024.
+    crop: essci

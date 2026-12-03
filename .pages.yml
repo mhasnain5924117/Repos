@@ -205,6 +205,10 @@ content:
           - { name: degree, label: Degree, type: string }
           - { name: school, label: School, type: string }
           - { name: details, label: Detail lines, type: text, list: true }
+      - name: education_photo
+        label: Photo under Education
+        type: object
+        fields: *photo_fields
       - name: at_a_glance
         label: At a glance box (write [[publication counts]] to insert automatic counts)
         type: object
@@ -299,6 +303,10 @@ content:
         fields:
           - { name: name, label: Institution, type: string }
           - { name: detail, label: Detail, type: string }
+      - name: collaboration_photo
+        label: Photo under collaborations
+        type: object
+        fields: *photo_fields
 
   # ------------------------------------------------------------------ Teaching
   - name: teaching

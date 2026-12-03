@@ -1,5 +1,5 @@
 intro: Citation counts are on [Google
-  Scholar](https://scholar.google.com/citations?user=YYpAj5AAAAAJ&hl=en) and
+  Scholar](https://scholar.google.com/citations?user=YYpAj5AAAAAJ&hl=en) (as of [[as of]]) and
   [ORCID](https://orcid.org/0009-0004-6871-9713). My name is in bold in the
   author lists below.
 items:
@@ -13,12 +13,23 @@ items:
     title: "MIGONet: A multiple-input graph neural operator with solver-free
       discrete manufactured-solution training"
     venue: Transport Phenomena
-    details: "2026"
+    details: "1(4), Article 20260133, published online December 2, 2026"
     links:
       - label: doi:10.1515/tp-2026-0133
         url: https://doi.org/10.1515/tp-2026-0133
       - label: arXiv:2611.05876
         url: https://arxiv.org/abs/2611.05876
+  - category: journal
+    status: to appear
+    selected: false
+    authors: M. Hasnain, N. K. Anand, P. Kumar, A. Srinivasa, S. Ji
+    title: A physics-regularized graph neural surrogate for flow and geometric
+      parameters extrapolation over a backward-facing step flow
+    venue: Physics of Fluids
+    details: Accepted November 2026
+    links:
+      - label: SSRN preprint doi:10.2139/ssrn.6446623
+        url: https://dx.doi.org/10.2139/ssrn.6446623
   - category: journal
     status: published
     selected: false
@@ -30,15 +41,6 @@ items:
     links:
       - label: doi:10.1016/j.icheatmasstransfer.2026.112653
         url: https://doi.org/10.1016/j.icheatmasstransfer.2026.112653
-  - category: conference
-    status: to appear
-    selected: false
-    authors: M. Hasnain, N. K. Anand, A. Srinivasa
-    title: A manufactured-solution-based data generation framework for machine
-      learning models of transport PDEs
-    venue: Proceedings of the ASME International Mechanical Engineering Congress and
-      Exposition (IMECE 2026)
-    details: Fluids Engineering, Vancouver, BC, Canada, November 8–12, 2026
   - category: conference
     status: published
     selected: true
@@ -134,17 +136,6 @@ items:
   - category: preprint
     status: under review
     selected: false
-    authors: M. Hasnain, N. K. Anand, P. Kumar, A. Srinivasa, S. Ji
-    title: A physics-regularized graph neural surrogate for parametric and geometric
-      extrapolation in backward-facing step flow
-    venue: Physics of Fluids
-    details: "2026"
-    links:
-      - label: SSRN doi:10.2139/ssrn.6446623
-        url: https://dx.doi.org/10.2139/ssrn.6446623
-  - category: preprint
-    status: under review
-    selected: false
     authors: M. Hasnain, H. Sezer, J. H. Mason
     title: "Modeling heat and mass transfer in metal hydride hydrogen storage
       reactors: Impact of operating conditions and reactor size on hydrogen
@@ -153,6 +144,14 @@ items:
     links:
       - label: SSRN 4898120
         url: https://ssrn.com/abstract=4898120
+  - category: preprint
+    status: under review
+    selected: false
+    authors: M. F. Wahid, R. Tafreshi, M. Hasnain, N. K. Anand
+    title: Nonlinear coordinate warping for non-intrusive reduced-order modeling of
+      parametric convective flows
+    venue: ASME Journal of Heat and Mass Transfer
+    details: "2026"
   - category: presentation
     status: published
     selected: false
@@ -311,10 +310,10 @@ items:
     venue: Georgia Southern University Student Research Symposium
     details: Statesboro, GA, April 2023
 photos:
-  - image: assets/images/photos/poster-tamu-energy-2024.jpg
+  - image: assets/images/photos/poster-tamu-energy-2025.jpg
     alt: Muhammad Hasnain beside his poster on coupled heat and mass transfer in
       metal hydrides at the Texas A&M Conference on Energy
-    caption: Texas A&M Conference on Energy poster session.
+    caption: Texas A&M Conference on Energy poster session, September 2025.
     width: 618
     height: 1100
   - image: assets/images/photos/poster-gsu-2024-gypsum.jpg
