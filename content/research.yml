@@ -288,3 +288,10 @@ collaborations:
     detail: Mechanical and Aerospace Engineering
   - name: Idaho National Laboratory and General Atomics
     detail: DOE proposal collaborations
+
+collaboration_photo:
+  image: assets/images/photos/firegy-lab-symposium-2023.jpg
+  width: 800
+  height: 600
+  alt: Muhammad Hasnain with Dr. Hayri Sezer and FireGY Laboratory members in front of their posters at the 2023 Georgia Southern Student Research Symposium
+  caption: FireGY Laboratory with Dr. Hayri Sezer at the 2023 Student Research Symposium.

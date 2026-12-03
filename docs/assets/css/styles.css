@@ -801,6 +801,23 @@ figcaption {
   object-position: center 30%;
 }
 
+.pos-essci {
+  object-position: 22% 46%;
+}
+
+.section-photo {
+  margin: 1.4rem 0 0;
+  max-width: 640px;
+}
+
+.section-photo img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center 35%;
+  border: 1px solid #d5dde6;
+}
+
 .contact-list {
   list-style: none;
   margin: 1.1rem 0;
@@ -1536,9 +1553,18 @@ section[id] {
   border: 1px solid #d5cfc3;
 }
 
-/* Three photos side by side in the Talks section */
+/* Two portraits, then a wide landscape photo beneath them. */
 .photo-pair:has(> figure:nth-child(3)) {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: 1fr 1fr;
+}
+
+.photo-pair:has(> figure:nth-child(3)) figure:nth-child(3) {
+  grid-column: 1 / -1;
+}
+
+.photo-pair:has(> figure:nth-child(3)) figure:nth-child(3) img {
+  aspect-ratio: 16 / 9;
+  object-position: center;
 }
 
 /* Back-to-top button */
@@ -1610,9 +1636,6 @@ section[id] {
     width: 180px;
   }
 
-  .photo-pair:has(> figure:nth-child(3)) {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
 }
 
 @media print {

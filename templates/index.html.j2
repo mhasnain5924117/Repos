@@ -183,6 +183,14 @@
               </li>
               {%- endfor %}
             </ol>
+            {%- if profile.education_photo %}
+            <figure class="section-photo">
+              <img src="{{ profile.education_photo.image }}" alt="{{ profile.education_photo.alt }}" loading="lazy"{% if profile.education_photo.width %} width="{{ profile.education_photo.width }}" height="{{ profile.education_photo.height }}"{% endif %} />
+              {%- if profile.education_photo.caption %}
+              <figcaption>{{ profile.education_photo.caption | md }}</figcaption>
+              {%- endif %}
+            </figure>
+            {%- endif %}
           </div>
           <aside class="about-aside">
             <h3>At a glance</h3>
@@ -315,6 +323,14 @@
             <li><span class="collab-name">{{ c.name }}</span><span class="collab-detail">{{ c.detail }}</span></li>
             {%- endfor %}
           </ul>
+          {%- if research.collaboration_photo %}
+          <figure class="section-photo">
+            <img src="{{ research.collaboration_photo.image }}" alt="{{ research.collaboration_photo.alt }}" loading="lazy"{% if research.collaboration_photo.width %} width="{{ research.collaboration_photo.width }}" height="{{ research.collaboration_photo.height }}"{% endif %} />
+            {%- if research.collaboration_photo.caption %}
+            <figcaption>{{ research.collaboration_photo.caption | md }}</figcaption>
+            {%- endif %}
+          </figure>
+          {%- endif %}
         </div>
       </section>
 

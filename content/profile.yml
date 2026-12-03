@@ -107,6 +107,13 @@ education:
     details:
       - Exchange semester at Western Carolina University (Spring 2020) as a U.S. Department of State Global UGRAD scholar
 
+education_photo:
+  image: assets/images/photos/ms-defense-committee-2024.jpg
+  width: 800
+  height: 600
+  alt: Muhammad Hasnain standing with his MS thesis committee after the defense at Georgia Southern University
+  caption: With my MS thesis committee after the defense, Georgia Southern, June 2024.
+
 # The "At a glance" box. Write [[publication counts]] to insert counts that update automatically
 # from your publications list.
 at_a_glance:
