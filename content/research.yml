@@ -92,8 +92,8 @@ areas:
     text: >-
       I work on the infrastructure that makes learned PDE models usable at scale. I developed a
       solver-free, method-of-manufactured-solutions data-generation framework for training and
-      benchmarking neural operators across PDE classes, parameter ranges, and boundary conditions
-      (ASME IMECE 2026, to appear), and built on it to propose MIGONet, a multiple-input graph neural
+      benchmarking neural operators across PDE classes, parameter ranges, and boundary conditions,
+      and built on it to propose MIGONet, a multiple-input graph neural
       operator trained on solver-free discrete manufactured solutions (*Transport Phenomena*, 2026). I
       also studied stable autoregressive rollout of graph surrogates for transient advection-diffusion
       systems. As part of the ShockCast team, I contributed to a two-phase framework that learns
